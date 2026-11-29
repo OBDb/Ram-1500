@@ -91,6 +91,21 @@ test_cases:
     18DAF110100C41700704000A
     18DAF110218D000000000100
 - expected_values:
+    BP_A: BP_A_OL
+    BP_A_ACT: 77.375
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 33
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    18DAF110100C417007042009
+    18DAF11021AC000000000100
+- expected_values:
     BP_A: BP_A_CL
     BP_A_ACT: 83.21875
     BP_A_ACT_SUP: 1
