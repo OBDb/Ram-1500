@@ -4,11 +4,11 @@ test_cases:
     1500_KNOCK_SENS_1: 0.22461
   response: 7E8056201A90B80
 - expected_values:
+    1500_KNOCK_SENS_1: 0.23438
+  response: 7E8056201A90C00
+- expected_values:
     1500_KNOCK_SENS_1: 0.26856
   response: 7E8056201A90DC0
-- expected_values:
-    1500_KNOCK_SENS_1: 0.27344
-  response: 7E8056201A90E00
 - expected_values:
     1500_KNOCK_SENS_1: 0.9424
   response: 7E8056201A93040
