@@ -126,7 +126,7 @@
   "signals": [
     {"id": "1500_FLI_7E0", "path": "Fuel", "fmt": { "len": 16, "max": 18637, "min": -18638, "mul": 711, "div": 1250, "sign": true, "unit": "liters" }, "name": "Fuel level"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "043B"}, "freq": 5, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "years": [2014, 2017, 2020], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "043B"}, "freq": 5, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "years": [2014, 2017, 2020] },
   "signals": [
     {"id": "1500_ODO", "path": "Trips", "fmt": { "len": 16, "max": 536862.72, "mul": 8.192, "unit": "miles" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},

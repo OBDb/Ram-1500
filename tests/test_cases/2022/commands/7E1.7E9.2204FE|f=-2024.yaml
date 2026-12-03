@@ -1,11 +1,14 @@
 command_id: 7E1.7E9.2204FE|f=-2024
 test_cases:
 - expected_values:
-    1500_ATF_T: 174.2
-  response: 7E9066204FE777879
+    1500_ATF_T: 48.2
+  response: 7E9066204FE312F31
 - expected_values:
-    1500_ATF_T: 186.8
-  response: 7E9066204FE7E7E7F
+    1500_ATF_T: 195.8
+  response: 7E9066204FE838484
 - expected_values:
-    1500_ATF_T: 188.6
-  response: 7E9066204FE7F7E7F
+    1500_ATF_T: 197.6
+  response: 7E9066204FE848283
+- expected_values:
+    1500_ATF_T: 197.6
+  response: 7E9066204FE848485

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22043B|f=-2024
+test_cases:
+- expected_values:
+    1500_ODO: 11051.008
+  response: 7E80562043B0545
+- expected_values:
+    1500_ODO: 12509.184
+  response: 7E80562043B05F7
+- expected_values:
+    1500_ODO: 12771.328
+  response: 7E80562043B0617

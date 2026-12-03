@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     BARO: 88
   response: '7E803413358'
+- expected_values:
+    BARO: 100
+  response: '7E803413364'

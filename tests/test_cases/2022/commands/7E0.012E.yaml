@@ -4,6 +4,9 @@ test_cases:
     EVAP_PCT: 0
   response: 7E803412E00
 - expected_values:
+    EVAP_PCT: 10.98039
+  response: 7E803412E1C
+- expected_values:
     EVAP_PCT: 22.7451
   response: 7E803412E3A
 - expected_values:
