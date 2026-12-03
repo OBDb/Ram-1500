@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2117|f=-2024
+test_cases:
+- expected_values:
+    1500_LINE_P: 99
+    1500_LINE_P_DUTY: 9.62748
+  response: 7E807611718A2635E78
+- expected_values:
+    1500_LINE_P: 119
+    1500_LINE_P_DUTY: 14.09313
+  response: 7E8076117240F777078
+- expected_values:
+    1500_LINE_P: 49
+    1500_LINE_P_DUTY: 22.63664
+  response: 7E807611739EB313232
+- expected_values:
+    1500_LINE_P: 49
+    1500_LINE_P_DUTY: 23.0458
+  response: 7E80761173AF7313232
+- expected_values:
+    1500_LINE_P: 48
+    1500_LINE_P_DUTY: 23.11756
+  response: 7E80761173B26303132
+- expected_values:
+    1500_LINE_P: 49
+    1500_LINE_P_DUTY: 25.21374
+  response: '7E80761174083313232'

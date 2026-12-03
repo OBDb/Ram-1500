@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2118|f=-2024
+test_cases:
+- expected_values:
+    1500_ATF_T_V_2: 73.53125
+  response: '7E8056118126202'
+- expected_values:
+    1500_ATF_T_V_2: 79.8125
+  response: 7E805611813F404
+- expected_values:
+    1500_ATF_T_V_2: 104.54688
+  response: 7E80561181A2304
+- expected_values:
+    1500_ATF_T_V_2: 113.04688
+  response: 7E80561181C4304

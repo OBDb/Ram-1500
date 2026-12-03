@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22B028|f=-2024
+test_cases:
+- expected_values:
+    1500_TQ_CONV_SLIP_VAR_1: 0
+  response: 7E80562B0280000
+- expected_values:
+    1500_TQ_CONV_SLIP_VAR_1: -0.70312
+  response: 7E80562B028FFCE
+- expected_values:
+    1500_TQ_CONV_SLIP_VAR_1: -0.01406
+  response: 7E80562B028FFFF
