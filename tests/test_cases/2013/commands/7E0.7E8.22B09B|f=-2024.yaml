@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22B09B|f=-2024
+test_cases:
+- expected_values:
+    1500_TQ_CONV_LOCK: 32
+  response: 7E80462B09B20
+- expected_values:
+    1500_TQ_CONV_LOCK: 64
+  response: 7E80462B09B40
+- expected_values:
+    1500_TQ_CONV_LOCK: 128
+  response: 7E80462B09B80

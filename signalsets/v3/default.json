@@ -13,16 +13,16 @@
     {"id": "1500_TP_RL", "path": "Tires", "fmt": {"bix": 40, "len": 8, "max": 255, "nullmax": 255, "unit": "psi" }, "name": "Rear left tire pressure",   "suggestedMetric": "rearLeftTirePressure"},
     {"id": "1500_TP_RR", "path": "Tires", "fmt": {"bix": 48, "len": 8, "max": 255, "nullmax": 255, "unit": "psi" }, "name": "Rear right tire pressure",  "suggestedMetric": "rearRightTirePressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "17"}, "freq": 1, "filter": { "to": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "17"}, "freq": 1, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
     {"id": "1500_LINE_P_DUTY", "path": "Engine", "fmt": {           "len": 16, "max": 100, "div": 655, "unit": "percent" }, "name": "Line pressure duty cycle"},
     {"id": "1500_LINE_P",      "path": "Engine", "fmt": {"bix": 16, "len": 8,  "max": 255,             "unit": "psi"     }, "name": "Line pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "18"}, "freq": 5, "filter": { "to": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "18"}, "freq": 5, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
     {"id": "1500_ATF_T_V_2", "path": "Transmission", "fmt": { "len": 16, "max": 1023, "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature v.2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "23"}, "freq": 5, "filter": { "to": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "23"}, "freq": 5, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
     {"id": "1500_AAT",   "path": "Engine",  "fmt": {           "len": 16, "max": 1023, "div": 64, "unit": "fahrenheit" }, "name": "Ambient air temperature"},
     {"id": "1500_BAT_T", "path": "Battery", "fmt": {"bix": 48, "len": 16, "max": 1023, "div": 64, "unit": "fahrenheit" }, "name": "Battery temperature"}
@@ -31,7 +31,7 @@
   "signals": [
     {"id": "1500_EOT_212D", "path": "Engine", "fmt": {"bix": 56, "len": 8, "max": 376, "min": -83, "mul": 9, "div": 5, "add": -83, "unit": "fahrenheit" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "3A"}, "freq": 5, "filter": { "to": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "3A"}, "freq": 5, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
     {"id": "1500_TRANS_SUMP_T_VAR_1",    "path": "Transmission", "fmt": {"bix": 80, "len": 8,  "max": 1020, "mul": 4,                        "unit": "fahrenheit" }, "name": "Transmission sump temperature, variant 1"},
     {"id": "1500_TRANS_TQ_CONV_T_VAR_1", "path": "Transmission", "fmt": {"bix": 96, "len": 16, "max": 1875, "mul": 9, "div": 320, "add": 32, "unit": "fahrenheit" }, "name": "Transmission torque converter temperature, variant 1"}
@@ -230,15 +230,15 @@
   "signals": [
     {"id": "1500_TRANS_TQ_CONV_T", "path": "Transmission", "fmt": { "len": 16, "max": 1843, "mul": 9, "div": 320, "unit": "fahrenheit" }, "name": "Transmission torque converter temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "B010"}, "freq": 5, "filter": { "to": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B010"}, "freq": 5, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
     {"id": "1500_ATF_T_VAR_1", "path": "Transmission", "fmt": { "len": 16, "max": 1023, "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature, variant 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "B028"}, "freq": 0.25, "filter": { "to": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B028"}, "freq": 0.25, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
     {"id": "1500_TQ_CONV_SLIP_VAR_1", "path": "Transmission", "fmt": { "len": 16, "max": 460, "min": -460, "mul": 9, "div": 640, "sign": true, "unit": "rpm" }, "name": "Torque converter slip, variant 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "B09B"}, "freq": 1, "filter": { "to": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B09B"}, "freq": 1, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
     {"id": "1500_TQ_CONV_LOCK", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Torque converter lock status"}
   ]},
