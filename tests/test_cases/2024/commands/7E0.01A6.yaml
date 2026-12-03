@@ -4,17 +4,20 @@ test_cases:
     ODO: 27176.1
   response: "01A6\n7E8 06 41 A6 00 04 25 91 "
 - expected_values:
-    ODO: 26998.6
-  response: 7E80641A600041EA2
+    ODO: 8890.8
+  response: 7E80641A600015B4C
 - expected_values:
-    ODO: 27007.9
-  response: 7E80641A600041EFF
+    ODO: 8908.7
+  response: 7E80641A600015BFF
 - expected_values:
-    ODO: 27136
-  response: 7E80641A600042400
+    ODO: 9497.6
+  response: 7E80641A600017300
 - expected_values:
-    ODO: 32572.6
-  response: 7E80641A60004F85E
+    ODO: 13082.3
+  response: 7E80641A60001FF07
+- expected_values:
+    ODO: 13107.5
+  response: 7E80641A600020003
 - expected_values:
     ODO: 44545.2
   response: 7E80641A60006CC0C

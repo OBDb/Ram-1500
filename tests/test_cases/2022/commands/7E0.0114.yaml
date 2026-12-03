@@ -4,3 +4,7 @@ test_cases:
     O2S11: 0.645
     SHRTFT11: 1.5625
   response: '7E80441148182'
+- expected_values:
+    O2S11: 0.76
+    SHRTFT11: 4.6875
+  response: '7E80441149886'

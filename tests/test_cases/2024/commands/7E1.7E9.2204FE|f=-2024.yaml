@@ -7,11 +7,11 @@ test_cases:
     1500_ATF_T: 30.2
   response: 7E9066204FE272526
 - expected_values:
-    1500_ATF_T: 194
-  response: 7E9066204FE828382
-- expected_values:
-    1500_ATF_T: 194
-  response: 7E9066204FE828383
-- expected_values:
     1500_ATF_T: 195.8
-  response: 7E9066204FE838383
+  response: 7E9066204FE838485
+- expected_values:
+    1500_ATF_T: 197.6
+  response: 7E9066204FE848585
+- expected_values:
+    1500_ATF_T: 199.4
+  response: 7E9066204FE858485

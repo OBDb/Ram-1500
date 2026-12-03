@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TQ_ACT: 13
   response: 7E80341628A
+- expected_values:
+    TQ_ACT: 17
+  response: 7E80341628E
