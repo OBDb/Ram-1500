@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220227|f=-2024
 test_cases:
 - expected_values:
-    1500_FLI_INPUT: 61.56863
-  response: 7E8046202279D
+    1500_FLI_INPUT: 59.60784
+  response: '7E80462022798'
 - expected_values:
     1500_FLI_INPUT: 78.43137
   response: 7E804620227C8

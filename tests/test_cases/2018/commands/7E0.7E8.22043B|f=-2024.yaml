@@ -4,29 +4,5 @@ test_cases:
     1500_ODO: 44515.328
   response: 7E80562043B153A
 - expected_values:
-    1500_ODO: 44539.904
-  response: 7E80562043B153D
-- expected_values:
-    1500_ODO: 44556.288
-  response: 7E80562043B153F
-- expected_values:
-    1500_ODO: 44580.864
-  response: 7E80562043B1542
-- expected_values:
-    1500_ODO: 44597.248
-  response: 7E80562043B1544
-- expected_values:
-    1500_ODO: 44613.632
-  response: 7E80562043B1546
-- expected_values:
-    1500_ODO: 44630.016
-  response: 7E80562043B1548
-- expected_values:
-    1500_ODO: 44638.208
-  response: 7E80562043B1549
-- expected_values:
-    1500_ODO: 45064.192
-  response: 7E80562043B157D
-- expected_values:
-    1500_ODO: 45072.384
-  response: 7E80562043B157E
+    1500_ODO: 119177.216
+  response: 7E80562043B38D4

@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220109|f=-2024
 test_cases:
 - expected_values:
-    1500_BAROMETRIC_P: 99.6
-  response: 7E80562010901F2
+    1500_BAROMETRIC_P: 98.2
+  response: 7E80562010901EB
 - expected_values:
     1500_BAROMETRIC_P: 102
   response: 7E80562010901FE
