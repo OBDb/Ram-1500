@@ -153,6 +153,8 @@ unsupported_commands_by_ecu:
   - 7DA.22A021
   - 7DA.22A022
   - 7DA.22A023
+  "7DF":
+  - 7DF.0144
   "7E0":
   - 7E0.7E8.2117|f=-2024:1500_LINE_P,1500_LINE_P_DUTY
   - 7E0.7E8.2118|f=-2024:1500_ATF_T_V_2
