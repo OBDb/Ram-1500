@@ -13,6 +13,9 @@ test_cases:
     1500_STEER_ANGLE: -2.2
   response: 18DAF130076208851C0A1C0A
 - expected_values:
+    1500_STEER_ANGLE: 3.9
+  response: 18DAF130076208851C471C47
+- expected_values:
     1500_STEER_ANGLE: 8.2
   response: 18DAF130076208851C721C72
 - expected_values:
