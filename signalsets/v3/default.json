@@ -36,6 +36,11 @@
     {"id": "1500_TRANS_SUMP_T_VAR_1",    "path": "Transmission", "fmt": {"bix": 80, "len": 8,  "max": 1020, "mul": 4,                        "unit": "fahrenheit" }, "name": "Transmission sump temperature, variant 1"},
     {"id": "1500_TRANS_TQ_CONV_T_VAR_1", "path": "Transmission", "fmt": {"bix": 96, "len": 16, "max": 1875, "mul": 9, "div": 320, "add": 32, "unit": "fahrenheit" }, "name": "Transmission torque converter temperature, variant 1"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "62"}, "freq": 5,
+  "signals": [
+    {"id": "1500_EOP_7E0", "path": "Engine", "fmt": {           "len": 16, "max": 65535,                                         "unit": "kilopascal" }, "name": "Engine oil pressure"},
+    {"id": "1500_EOT",     "path": "Engine", "fmt": {"bix": 56, "len": 16, "max": 6280,  "min": -273, "div": 10, "add": -273.14, "unit": "celsius"    }, "name": "Engine oil temperature"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "A7"}, "freq": 1, "filter": { "to": 2024 },
   "signals": [
     {"id": "1500_AC_HIGH_SIDE_P", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 1191, "div": 55, "unit": "psi" }, "name": "Air conditioning high side pressure"}
@@ -47,6 +52,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "B3"}, "freq": 0.25, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "years": [2014, 2017, 2020], "from": 2024 },
   "signals": [
     {"id": "1500_RADIATOR_FAN_SPD", "path": "Movement", "fmt": {"bix": 80, "len": 8, "max": 132600, "mul": 520, "unit": "rpm" }, "name": "Radiator fan speed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "B7"}, "freq": 1,
+  "signals": [
+    {"id": "1500_FUEL_P", "path": "Fuel", "fmt": {"bix": 200, "len": 16, "max": 6553, "div": 10, "unit": "kilopascal" }, "name": "Fuel pressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "CA"}, "freq": 5, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "years": [2014, 2017, 2020], "from": 2024 },
   "signals": [
@@ -62,6 +71,10 @@
   "signals": [
     {"id": "1500_BAROMETRIC_P", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "kilopascal" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "011D"}, "freq": 5,
+  "signals": [
+    {"id": "1500_ECT", "path": "Engine", "fmt": { "len": 8, "max": 191, "min": -64, "add": -64, "unit": "celsius" }, "name": "Engine coolant temperature"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0127"}, "freq": 5, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "years": [2014, 2017, 2020], "from": 2024 },
   "signals": [
     {"id": "1500_AAT_2", "path": "Engine", "fmt": { "len": 8, "max": 376, "min": -83, "mul": 9, "div": 5, "add": -83, "unit": "fahrenheit" }, "name": "Ambient temperature"}
@@ -73,6 +86,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0174"}, "freq": 1, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "years": [2014, 2020], "from": 2024 },
   "signals": [
     {"id": "1500_MAP", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "kilopascal" }, "name": "Intake manifold air pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0198"}, "freq": 1,
+  "signals": [
+    {"id": "1500_ENG_TEMEPRATURE", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine status raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "01A9"}, "freq": 1, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "years": [2014, 2017, 2020], "from": 2024 },
   "signals": [
@@ -162,6 +179,10 @@
   "signals": [
     {"id": "1500_MDS_ACTIVE", "path": "Engine", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "offon" }, "name": "Multi-displacement system active"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "114B"}, "freq": 0.25,
+  "signals": [
+    {"id": "1500_ACCEL_PEDAL_POS", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal position"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1247"}, "freq": 0.25, "filter": { "from": 2019, "to": 2024 }, "dbgfilter": { "years": [2020], "from": 2024 },
   "signals": [
     {"id": "1500_THROTTLE_INLET_P", "path": "Engine", "fmt": { "len": 16, "max": 409.5937, "div": 160, "unit": "kilopascal" }, "name": "Throttle inlet pressure"}
@@ -193,6 +214,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "173A"}, "freq": 0.25, "filter": { "from": 2019, "to": 2024 }, "dbgfilter": { "years": [2020], "from": 2024 },
   "signals": [
     {"id": "1500_RR_WHL_SPD", "path": "Tires", "fmt": { "len": 16, "max": 1023.9843, "div": 64, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1997"}, "freq": 1,
+  "signals": [
+    {"id": "1500_CMD_POWER", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Commanded power"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1F59"}, "freq": 1, "filter": { "from": 2019, "to": 2024 }, "dbgfilter": { "years": [2020], "from": 2024 },
   "signals": [
@@ -340,17 +365,65 @@
   "signals": [
     {"id": "1500_ECT_ECU", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "mul": 2, "div": 100, "add": -40, "unit": "celsius" }, "name": "Coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1845"}, "freq": 1,
+  "signals": [
+    {"id": "1500_CANISTER_CHG", "path": "Battery", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "percent" }, "name": "Canister charge"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1862"}, "freq": 0.25,
+  "signals": [
+    {"id": "1500_THROTTLE_BODY_OPENING", "path": "Engine", "fmt": { "len": 8, "max": 6.22, "mul": 0.024414, "unit": "percent" }, "name": "Throttle body opening"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1891"}, "freq": 1,
+  "signals": [
+    {"id": "1500_KNOCK_V_CYL_1", "path": "Battery", "fmt": { "len": 16, "max": 327675, "mul": 5, "unit": "millivolts" }, "name": "Knock voltage, cylinder 1"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1892"}, "freq": 1,
+  "signals": [
+    {"id": "1500_KNOCK_V_CYL_2_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Knock voltage, cylinder 2, raw"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "189A"}, "freq": 1,
+  "signals": [
+    {"id": "1500_EGR_VLV_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 131, "div": 500, "unit": "percent" }, "name": "Exhaust gas recirculation valve duty"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "18A8"}, "freq": 1,
+  "signals": [
+    {"id": "1500_LAMBDA_HEATER_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 20, "div": 13107, "unit": "percent" }, "name": "Lambda heater duty"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "18AD"}, "freq": 0.25,
+  "signals": [
+    {"id": "1500_ENG_TQ_DA10", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "newtonMeters" }, "name": "Engine torque"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "18B1"}, "freq": 0.25,
+  "signals": [
+    {"id": "1500_ENG_TQ_DA10_2", "path": "Engine", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "newtonMeters" }, "name": "Engine torque"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "18BA"}, "freq": 5,
+  "signals": [
+    {"id": "1500_EXH_GAS_T", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "celsius" }, "name": "Exhaust gas temperature"}
+  ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "190B"}, "freq": 0.25, "filter": { "from": 2025 },
   "signals": [
     {"id": "1500_VSS_ECU", "path": "Movement", "fmt": { "len": 16, "max": 300, "unit": "kilometersPerHour" }, "name": "Vehicle speed, engine computer", "suggestedMetric": "speed"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "192B"}, "freq": 1,
+  "signals": [
+    {"id": "1500_CRUISE_CTRL_TGT_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Cruise control, target, raw"}
   ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "192D"}, "freq": 1, "filter": { "from": 2025 },
   "signals": [
     {"id": "1500_GEAR_ECU", "path": "Transmission", "fmt": { "len": 8, "max": 9, "unit": "scalar" }, "name": "Gear engaged"}
   ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "192F"}, "freq": 1,
+  "signals": [
+    {"id": "1500_AC_P_DA10", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "unknown" }, "name": "Air conditioning pressure"}
+  ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "1935"}, "freq": 5, "filter": { "from": 2025 },
   "signals": [
     {"id": "1500_IAT_TURBO", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "mul": 2, "div": 100, "add": -40, "unit": "celsius" }, "name": "IAT post-intercooler"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "193A"}, "freq": 1,
+  "signals": [
+    {"id": "1500_TURBO_BOOST_ACTUATOR", "path": "Engine", "fmt": { "len": 8, "max": 99.22, "min": -100, "mul": 7813, "div": 10000, "sign": true, "unit": "percent" }, "name": "Turbo boost actuator duty"}
   ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "193F"}, "freq": 5, "filter": { "from": 2025 },
   "signals": [
@@ -372,9 +445,33 @@
   "signals": [
     {"id": "1500_BATT_V_ECU", "path": "Battery", "fmt": { "len": 16, "max": 20, "div": 2000, "unit": "volts" }, "name": "Battery voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1959"}, "freq": 1,
+  "signals": [
+    {"id": "1500_TURBO_BOOST_CMD", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Turbo boost, commanded"}
+  ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "195A"}, "freq": 1, "filter": { "from": 2025 },
   "signals": [
     {"id": "1500_BOOST", "path": "Engine", "fmt": { "len": 16, "max": 300, "min": -100, "div": 10, "add": -3276.8, "unit": "kilopascal" }, "name": "Turbo boost pressure", "suggestedMetric": "absoluteBoostPressure"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "195B"}, "freq": 1,
+  "signals": [
+    {"id": "1500_TURBO_BOOST_ADC", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "millivolts" }, "name": "Turbo boost ADC"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "196F"}, "freq": 1,
+  "signals": [
+    {"id": "1500_VARIABLE_VLV_TIM_PHASE", "path": "Engine", "fmt": { "len": 8, "max": 99.6, "mul": 25, "div": 64, "unit": "percent" }, "name": "Variable valve timing phase duty"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "198C"}, "freq": 1,
+  "signals": [
+    {"id": "1500_VARIABLE_VLV_TIM_OPERATION", "path": "Engine", "fmt": {"bix": 3, "len": 5, "max": 31, "unit": "scalar" }, "name": "Variable valve timing operation mode"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "19BD"}, "freq": 1,
+  "signals": [
+    {"id": "1500_BAT_ST_CHG", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Battery state of charge"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "2005"}, "freq": 0.25,
+  "signals": [
+    {"id": "1500_MAX_RPM_REACHED", "path": "Movement", "fmt": { "len": 8, "max": 5080, "min": -5120, "mul": 40, "sign": true, "unit": "celsius" }, "name": "Max RPM reached"}
   ]},
 { "hdr": "DA18", "rax": "18", "cmd": {"22": "04FE"}, "freq": 1, "filter": { "from": 2025 }, "dbgfilter": { "from": 2027 },
   "signals": [
