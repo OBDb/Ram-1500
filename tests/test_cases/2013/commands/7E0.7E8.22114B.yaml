@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22114B
+test_cases:
+- expected_values:
+    1500_ACCEL_PEDAL_POS: 8.23529
+  response: 7E80462114B15
+- expected_values:
+    1500_ACCEL_PEDAL_POS: 18.82353
+  response: 7E80462114B30
+- expected_values:
+    1500_ACCEL_PEDAL_POS: 23.13725
+  response: 7E80462114B3B
+- expected_values:
+    1500_ACCEL_PEDAL_POS: 23.52941
+  response: 7E80462114B3C
+- expected_values:
+    1500_ACCEL_PEDAL_POS: 26.66667
+  response: 7E80462114B44
+- expected_values:
+    1500_ACCEL_PEDAL_POS: 29.41176
+  response: 7E80462114B4B
+- expected_values:
+    1500_ACCEL_PEDAL_POS: 29.80392
+  response: 7E80462114B4C
