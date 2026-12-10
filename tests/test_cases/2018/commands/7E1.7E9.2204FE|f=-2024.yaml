@@ -8,4 +8,7 @@ test_cases:
   response: 7E9066204FE7D7D7E
 - expected_values:
     1500_ATF_T: 186.8
+  response: 7E9066204FE7E7C7D
+- expected_values:
+    1500_ATF_T: 186.8
   response: 7E9066204FE7E7E7E
