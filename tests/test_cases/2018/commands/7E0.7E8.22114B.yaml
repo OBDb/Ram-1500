@@ -4,5 +4,5 @@ test_cases:
     1500_ACCEL_PEDAL_POS: 8.23529
   response: 7E80462114B15
 - expected_values:
-    1500_ACCEL_PEDAL_POS: 41.17647
-  response: 7E80462114B69
+    1500_ACCEL_PEDAL_POS: 56.47059
+  response: 7E80462114B90
