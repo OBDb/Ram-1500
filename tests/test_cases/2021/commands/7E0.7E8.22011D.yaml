@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22011D
 test_cases:
 - expected_values:
-    1500_ECT: 41
-  response: 7E80462011D69
+    1500_ECT: 40
+  response: 7E80462011D68
 - expected_values:
     1500_ECT: 85
   response: 7E80462011D95
