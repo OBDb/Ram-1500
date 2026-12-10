@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220198
+test_cases:
+- expected_values:
+    1500_ENG_TEMEPRATURE: 0
+  response: '7E8056201980000'
+- expected_values:
+    1500_ENG_TEMEPRATURE: 8192
+  response: '7E8056201982000'

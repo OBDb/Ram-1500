@@ -2,6 +2,21 @@ command_id: DB33.0170
 test_cases:
 - expected_values:
     BP_A: BP_A_OL
+    BP_A_ACT: 85.625
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 23.125
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    18DAF110100C41700702E40A
+    18DAF11021B4000000000100
+- expected_values:
+    BP_A: BP_A_OL
     BP_A_ACT: 83.96875
     BP_A_ACT_SUP: 1
     BP_A_CMD: 23.5
