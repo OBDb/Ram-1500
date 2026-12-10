@@ -7,5 +7,5 @@ test_cases:
     1500_ODO: 119177.216
   response: 7E80562043B38D4
 - expected_values:
-    1500_ODO: 119291.904
-  response: 7E80562043B38E2
+    1500_ODO: 119472.128
+  response: 7E80562043B38F8
