@@ -1,8 +1,8 @@
 command_id: DB33.0111
 test_cases:
 - expected_values:
-    TP: 11.76471
-  response: 18DAF1100341111E
+    TP: 11.37255
+  response: 18DAF1100341111D
 - expected_values:
     TP: 44.31373
   response: 18DAF11003411171
