@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     1500_ACCEL_PEDAL_POS: 7.84314
   response: 7E80462114B14
+- expected_values:
+    1500_ACCEL_PEDAL_POS: 31.37255
+  response: 7E80462114B50
