@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     1500_CMD_POWER: 0
   response: '7E80462199700'
+- expected_values:
+    1500_CMD_POWER: 43.92157
+  response: '7E80462199770'

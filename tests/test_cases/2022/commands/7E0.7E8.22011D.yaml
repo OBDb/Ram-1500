@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     1500_ECT: 10
   response: 7E80462011D4A
+- expected_values:
+    1500_ECT: 97
+  response: 7E80462011DA1
