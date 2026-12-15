@@ -1,8 +1,8 @@
 command_id: DB33.010F
 test_cases:
 - expected_values:
-    IAT: 4
-  response: 18DAF11003410F2C
+    IAT: 2
+  response: 18DAF11003410F2A
 - expected_values:
     IAT: 215
   response: 18DAF11003410FFF
