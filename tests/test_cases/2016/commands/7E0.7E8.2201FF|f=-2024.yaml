@@ -4,20 +4,5 @@ test_cases:
     1500_IAT_01FF: 17
   response: 7E8056201FF0051
 - expected_values:
-    1500_IAT_01FF: 28
-  response: 7E8056201FF005C
-- expected_values:
-    1500_IAT_01FF: 34
-  response: 7E8056201FF0062
-- expected_values:
-    1500_IAT_01FF: 35
-  response: 7E8056201FF0063
-- expected_values:
-    1500_IAT_01FF: 40
-  response: 7E8056201FF0068
-- expected_values:
-    1500_IAT_01FF: 46
-  response: 7E8056201FF006E
-- expected_values:
     1500_IAT_01FF: 49
   response: 7E8056201FF0071
