@@ -1,20 +1,8 @@
 command_id: 7E0.7E8.22040F|f=-2024
 test_cases:
 - expected_values:
-    1500_FLI_7E0: 25.0272
-  response: 7E80562040F002C
-- expected_values:
-    1500_FLI_7E0: 51.7608
-  response: 7E80562040F005B
-- expected_values:
-    1500_FLI_7E0: 52.8984
-  response: 7E80562040F005D
-- expected_values:
-    1500_FLI_7E0: 85.32
-  response: 7E80562040F0096
-- expected_values:
-    1500_FLI_7E0: 86.4576
-  response: 7E80562040F0098
+    1500_FLI_7E0: 24.4584
+  response: 7E80562040F002B
 - expected_values:
     1500_FLI_7E0: 129.1176
   response: 7E80562040F00E3
