@@ -4,5 +4,5 @@ test_cases:
     1500_ATF_T_7E1_7E1: 16
   response: '7E90462504338'
 - expected_values:
-    1500_ATF_T_7E1_7E1: 105
-  response: '7E90462504391'
+    1500_ATF_T_7E1_7E1: 108
+  response: '7E90462504394'
