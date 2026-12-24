@@ -1,6 +1,10 @@
 command_id: DA18.18.22051A|f=2025-
 test_cases:
 - expected_values:
+    1500_GEAR_CURRENT: 1
+    1500_GEAR_DESIRED: 1
+  response: 18DAF1180462051A11
+- expected_values:
     1500_GEAR_CURRENT: 3
     1500_GEAR_DESIRED: 3
   response: 18DAF1180462051A33
