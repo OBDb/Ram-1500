@@ -1,0 +1,9 @@
+# Synthetic decoder examples for Ram-1500.
+command_id: 7E0.7E8.22507B|f=2014-2016
+test_cases:
+- expected_values:
+    1500_VGT_CMD: -22
+  response: '7E80462507B64'
+- expected_values:
+    1500_VGT_CMD: 56
+  response: '7E80462507BC8'

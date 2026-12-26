@@ -1,0 +1,9 @@
+# Synthetic decoder examples for Ram-1500.
+command_id: 7E0.7E8.22D02A|f=2014-2016
+test_cases:
+- expected_values:
+    1500_DPF_DIST_REGEN: 100.5
+  response: '7E80662D02AA50648'
+- expected_values:
+    1500_DPF_DIST_REGEN: 33
+  response: '7E80662D02A000210'
