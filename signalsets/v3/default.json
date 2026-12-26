@@ -223,6 +223,14 @@
   "signals": [
     {"id": "1500_WASTEGATE_POS_SENS", "path": "Engine", "fmt": { "len": 16, "max": 319.8107, "mul": 61, "div": 12500, "unit": "volts" }, "name": "Wastegate position sensor"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "507B"}, "freq": 15, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "1500_VGT_CMD", "path": "Engine", "fmt": { "len": 8, "max": 98.9, "min": -100, "mul": 39, "div": 50, "add": -100, "unit": "percent" }, "name": "Variable geometry turbo actuator, commanded position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "508D"}, "freq": 15, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "1500_DPF_SOOT_LOAD", "path": "Engine", "fmt": { "len": 16, "max": 1008.2307692308, "div": 65, "unit": "percent" }, "name": "Particulate filter soot load"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "70B8"}, "freq": 5, "filter": { "to": 2024 },
   "signals": [
     {"id": "1500_IAT_70B8", "path": "Engine", "fmt": { "len": 16, "max": 1260.2976, "min": -40, "mul": 0.0198412698, "add": -40, "unit": "celsius" }, "name": "Intake manifold air temperature", "suggestedMetric": "intakeAirTemperature"}
@@ -266,6 +274,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B09B"}, "freq": 1, "filter": { "to": 2024 }, "dbgfilter": { "to": 2012, "from": 2014 },
   "signals": [
     {"id": "1500_TQ_CONV_LOCK", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Torque converter lock status"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "D02A"}, "freq": 15, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "1500_DPF_DIST_REGEN", "path": "Engine", "fmt": {"bix": 8, "len": 16, "max": 4095.9375, "div": 16, "unit": "miles" }, "name": "Distance since last regeneration"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "0A"}, "freq": 5, "filter": { "to": 2024 },
   "signals": [

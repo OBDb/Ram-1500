@@ -1,0 +1,9 @@
+# Synthetic decoder examples for Ram-1500.
+command_id: 7E0.7E8.22508D|f=2014-2016
+test_cases:
+- expected_values:
+    1500_DPF_SOOT_LOAD: 50
+  response: '7E80562508D0CB2'
+- expected_values:
+    1500_DPF_SOOT_LOAD: 100
+  response: '7E80562508D1964'
