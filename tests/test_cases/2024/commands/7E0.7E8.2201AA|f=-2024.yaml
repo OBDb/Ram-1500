@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2201AA|f=-2024
+test_cases:
+- expected_values:
+    1500_KNOCK_SENS_2: 0.23598
+  response: 7E8056201AA0C15
+- expected_values:
+    1500_KNOCK_SENS_2: 0.27176
+  response: 7E8056201AA0DEA
+- expected_values:
+    1500_KNOCK_SENS_2: 0.31342
+  response: 7E8056201AA100C
+- expected_values:
+    1500_KNOCK_SENS_2: 0.41375
+  response: 7E8056201AA152F

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.220944|f=-2024
+test_cases:
+- expected_values:
+    1500_BRAKE_BOOSTER_P: 66.35
+  response: 7E80562094419EB
+- expected_values:
+    1500_BRAKE_BOOSTER_P: 66.9
+  response: 7E8056209441A22
+- expected_values:
+    1500_BRAKE_BOOSTER_P: 67.45
+  response: 7E8056209441A59
+- expected_values:
+    1500_BRAKE_BOOSTER_P: 70.2
+  response: 7E8056209441B6C
+- expected_values:
+    1500_BRAKE_BOOSTER_P: 70.75
+  response: 7E8056209441BA3

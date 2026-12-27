@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22069E|f=-2024
+test_cases:
+- expected_values:
+    1500_VARIABLE_VLV_TIM_OIL_P: 208
+  response: 7E80462069E34
+- expected_values:
+    1500_VARIABLE_VLV_TIM_OIL_P: 220
+  response: 7E80462069E37
+- expected_values:
+    1500_VARIABLE_VLV_TIM_OIL_P: 224
+  response: 7E80462069E38
+- expected_values:
+    1500_VARIABLE_VLV_TIM_OIL_P: 232
+  response: 7E80462069E3A
+- expected_values:
+    1500_VARIABLE_VLV_TIM_OIL_P: 240
+  response: 7E80462069E3C
+- expected_values:
+    1500_VARIABLE_VLV_TIM_OIL_P: 344
+  response: 7E80462069E56
+- expected_values:
+    1500_VARIABLE_VLV_TIM_OIL_P: 348
+  response: 7E80462069E57
+- expected_values:
+    1500_VARIABLE_VLV_TIM_OIL_P: 352
+  response: 7E80462069E58
+- expected_values:
+    1500_VARIABLE_VLV_TIM_OIL_P: 356
+  response: 7E80462069E59

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221F59|f=2019-2024
+test_cases:
+- expected_values:
+    1500_WASTEGATE_POS_SENS: 1.87392
+  response: 7E805621F590180
+- expected_values:
+    1500_WASTEGATE_POS_SENS: 2.03496
+  response: 7E805621F5901A1
