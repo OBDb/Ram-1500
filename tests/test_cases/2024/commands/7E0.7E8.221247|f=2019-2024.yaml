@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221247|f=2019-2024
+test_cases:
+- expected_values:
+    1500_THROTTLE_INLET_P: 98.44375
+  response: 7E8056212473D87
+- expected_values:
+    1500_THROTTLE_INLET_P: 98.45
+  response: 7E8056212473D88

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220237|f=-2024
+test_cases:
+- expected_values:
+    1500_INJ_WIDTH_CYL_4: 1.912
+  response: '7E80762023700000778'
+- expected_values:
+    1500_INJ_WIDTH_CYL_4: 2.024
+  response: 7E807620237000007E8
+- expected_values:
+    1500_INJ_WIDTH_CYL_4: 2.304
+  response: '7E80762023700000900'
+- expected_values:
+    1500_INJ_WIDTH_CYL_4: 2.576
+  response: 7E80762023700000A10

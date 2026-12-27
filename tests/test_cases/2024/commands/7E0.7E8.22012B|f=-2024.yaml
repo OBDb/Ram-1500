@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22012B|f=-2024
+test_cases:
+- expected_values:
+    1500_CAT_MODEL_T: 491
+  response: 7E80562012B01EB
+- expected_values:
+    1500_CAT_MODEL_T: 495
+  response: 7E80562012B01EF
+- expected_values:
+    1500_CAT_MODEL_T: 515
+  response: 7E80562012B0203

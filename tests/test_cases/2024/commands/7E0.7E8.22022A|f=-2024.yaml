@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22022A|f=-2024
+test_cases:
+- expected_values:
+    1500_EOP: 30.16
+  response: 7E80462022A34
+- expected_values:
+    1500_EOP: 32.48
+  response: 7E80462022A38
+- expected_values:
+    1500_EOP: 33.64
+  response: 7E80462022A3A
+- expected_values:
+    1500_EOP: 34.8
+  response: 7E80462022A3C
+- expected_values:
+    1500_EOP: 49.88
+  response: 7E80462022A56
+- expected_values:
+    1500_EOP: 50.46
+  response: 7E80462022A57
+- expected_values:
+    1500_EOP: 51.04
+  response: 7E80462022A58
+- expected_values:
+    1500_EOP: 51.62
+  response: 7E80462022A59
