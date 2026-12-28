@@ -13,6 +13,9 @@ test_cases:
     1500_EOP: 34.8
   response: 7E80462022A3C
 - expected_values:
+    1500_EOP: 49.3
+  response: 7E80462022A55
+- expected_values:
     1500_EOP: 49.88
   response: 7E80462022A56
 - expected_values:
@@ -24,3 +27,6 @@ test_cases:
 - expected_values:
     1500_EOP: 51.62
   response: 7E80462022A59
+- expected_values:
+    1500_EOP: 52.2
+  response: 7E80462022A5A

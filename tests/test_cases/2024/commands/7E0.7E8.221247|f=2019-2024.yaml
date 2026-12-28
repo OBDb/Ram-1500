@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     1500_THROTTLE_INLET_P: 98.45
   response: 7E8056212473D88
+- expected_values:
+    1500_THROTTLE_INLET_P: 98.49375
+  response: 7E8056212473D8F

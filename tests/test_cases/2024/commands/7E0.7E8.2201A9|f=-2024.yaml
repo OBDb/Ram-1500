@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.2201A9|f=-2024
 test_cases:
 - expected_values:
-    1500_KNOCK_SENS_1: 0.22751
-  response: 7E8056201A90BA6
+    1500_KNOCK_SENS_1: 0.21241
+  response: 7E8056201A90AE0
 - expected_values:
-    1500_KNOCK_SENS_1: 0.25628
-  response: 7E8056201A90D1F
-- expected_values:
-    1500_KNOCK_SENS_1: 0.33463
-  response: 7E8056201A91122
+    1500_KNOCK_SENS_1: 0.31441
+  response: 7E8056201A91019
 - expected_values:
     1500_KNOCK_SENS_1: 0.35065
   response: 7E8056201A911F4
+- expected_values:
+    1500_KNOCK_SENS_1: 0.35401
+  response: 7E8056201A91220

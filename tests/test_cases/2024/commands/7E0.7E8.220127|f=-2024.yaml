@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     1500_AAT_2: 21.4
   response: 7E8046201273A
+- expected_values:
+    1500_AAT_2: 32.2
+  response: '7E80462012740'
