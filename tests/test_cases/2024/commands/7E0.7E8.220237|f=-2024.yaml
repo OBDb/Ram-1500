@@ -10,5 +10,5 @@ test_cases:
     1500_INJ_WIDTH_CYL_4: 2.304
   response: '7E80762023700000900'
 - expected_values:
-    1500_INJ_WIDTH_CYL_4: 2.576
-  response: 7E80762023700000A10
+    1500_INJ_WIDTH_CYL_4: 2.568
+  response: 7E80762023700000A08

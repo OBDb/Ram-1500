@@ -7,6 +7,12 @@ test_cases:
     1500_AC_HIGH_SIDE_P_2: 210
   response: 7E8046203290F
 - expected_values:
+    1500_AC_HIGH_SIDE_P_2: 224
+  response: '7E80462032910'
+- expected_values:
+    1500_AC_HIGH_SIDE_P_2: 238
+  response: '7E80462032911'
+- expected_values:
     1500_AC_HIGH_SIDE_P_2: 280
   response: '7E80462032914'
 - expected_values:

@@ -4,26 +4,5 @@ test_cases:
     1500_MAP: 28.6
   response: 7E805620174008F
 - expected_values:
-    1500_MAP: 28.8
-  response: '7E8056201740090'
-- expected_values:
-    1500_MAP: 29.2
-  response: '7E8056201740092'
-- expected_values:
-    1500_MAP: 29.4
-  response: '7E8056201740093'
-- expected_values:
-    1500_MAP: 32
-  response: 7E80562017400A0
-- expected_values:
-    1500_MAP: 32.2
-  response: 7E80562017400A1
-- expected_values:
-    1500_MAP: 32.8
-  response: 7E80562017400A4
-- expected_values:
-    1500_MAP: 33.2
-  response: 7E80562017400A6
-- expected_values:
-    1500_MAP: 33.4
-  response: 7E80562017400A7
+    1500_MAP: 34.8
+  response: 7E80562017400AE

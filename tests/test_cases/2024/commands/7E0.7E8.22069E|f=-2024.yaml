@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     1500_VARIABLE_VLV_TIM_OIL_P: 356
   response: 7E80462069E59
+- expected_values:
+    1500_VARIABLE_VLV_TIM_OIL_P: 360
+  response: 7E80462069E5A
