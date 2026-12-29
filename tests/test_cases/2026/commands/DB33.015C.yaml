@@ -4,5 +4,5 @@ test_cases:
     EOT: 11
   response: 18DAF11003415C33
 - expected_values:
-    EOT: 99
-  response: 18DAF11003415C8B
+    EOT: 103
+  response: 18DAF11003415C8F
