@@ -7,6 +7,9 @@ test_cases:
     BARO: 82
   response: 18DAF11003413352
 - expected_values:
+    BARO: 83
+  response: 18DAF11003413353
+- expected_values:
     BARO: 84
   response: 18DAF11003413354
 - expected_values:
