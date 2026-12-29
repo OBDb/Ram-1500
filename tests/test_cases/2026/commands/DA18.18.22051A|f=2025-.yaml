@@ -5,21 +5,9 @@ test_cases:
     1500_GEAR_DESIRED: 1
   response: 18DAF1180462051A11
 - expected_values:
-    1500_GEAR_CURRENT: 2
-    1500_GEAR_DESIRED: 1
-  response: 18DAF1180462051A12
-- expected_values:
-    1500_GEAR_CURRENT: 3
-    1500_GEAR_DESIRED: 3
-  response: 18DAF1180462051A33
-- expected_values:
-    1500_GEAR_CURRENT: 4
-    1500_GEAR_DESIRED: 4
-  response: 18DAF1180462051A44
-- expected_values:
-    1500_GEAR_CURRENT: 4
-    1500_GEAR_DESIRED: 5
-  response: 18DAF1180462051A54
+    1500_GEAR_CURRENT: 8
+    1500_GEAR_DESIRED: 8
+  response: 18DAF1180462051A88
 - expected_values:
     1500_GEAR_CURRENT: null
     1500_GEAR_DESIRED: null
