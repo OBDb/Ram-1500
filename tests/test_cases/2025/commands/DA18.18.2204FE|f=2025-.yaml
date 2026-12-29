@@ -4,11 +4,11 @@ test_cases:
     1500_ATF_T_4THGEN: 17
   response: 18DAF118066204FE393D3F
 - expected_values:
-    1500_ATF_T_4THGEN: 85
-  response: 18DAF118066204FE7D8285
-- expected_values:
     1500_ATF_T_4THGEN: 86
   response: 18DAF118066204FE7E8284
 - expected_values:
     1500_ATF_T_4THGEN: 86
-  response: 18DAF118066204FE7E8385
+  response: 18DAF118066204FE7E8485
+- expected_values:
+    1500_ATF_T_4THGEN: 86
+  response: 18DAF118066204FE7E8486
