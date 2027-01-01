@@ -1,8 +1,8 @@
 command_id: DA18.18.2204FE|f=2025-
 test_cases:
 - expected_values:
-    1500_ATF_T_4THGEN: 17
-  response: 18DAF118066204FE393D3F
+    1500_ATF_T_4THGEN: 15
+  response: 18DAF118066204FE373B3D
 - expected_values:
     1500_ATF_T_4THGEN: 86
   response: 18DAF118066204FE7E8284
